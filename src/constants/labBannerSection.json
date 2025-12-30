@@ -1,0 +1,19 @@
+{
+  "banners": [
+    {
+      "id": 1,
+      "image": "https://cdn.netmeds.tech/v2/plain-cake-860195/netmed/wrkr/nmz/company/2/applications/65f562c1504a59a67f529ad4/theme/pictures/free/original/theme-image-1765346835992.jpeg",
+      "link": "/product/hlt-full-body"
+    },
+    {
+      "id": 2,
+      "image": "https://cdn.netmeds.tech/v2/plain-cake-860195/netmed/wrkr/nmz/company/2/applications/65f562c1504a59a67f529ad4/theme/pictures/free/original/theme-image-1763972098442.jpeg",
+      "link": "/products?q=diabetes"
+    },
+    {
+      "id": 3,
+      "image": "https://cdn.netmeds.tech/v2/plain-cake-860195/netmed/wrkr/nmz/company/2/applications/65f562c1504a59a67f529ad4/theme/pictures/free/original/theme-image-1763106889893.jpeg",
+      "link": "/product/aarogyam"
+    }
+  ]
+}
